@@ -6,57 +6,57 @@ import {
   QrCode,
   ShieldCheck,
   Sparkles,
-} from 'lucide-react';
-import { Link } from 'react-router-dom';
-import { QRTypeIcon } from '../components/common/QRTypeIcon';
-import { Card } from '../components/ui/Card';
-import { QR_TYPE_METADATA } from '../lib/qr-constants';
+} from "lucide-react";
+import { Link } from "react-router-dom";
+import { QRTypeIcon } from "../components/common/QRTypeIcon";
+import { Card } from "../components/ui/Card";
+import { QR_TYPE_METADATA } from "../lib/qr-constants";
 
 const STEPS = [
   {
-    step: '01',
-    title: 'Choose Content Type',
+    step: "01",
+    title: "Choose Content Type",
     description:
-      'Pick from 12 structured formats including URLs, Wi-Fi networks, vCards, WhatsApp, and social profiles.',
+      "Pick from 12 structured formats including URLs, Wi-Fi networks, vCards, WhatsApp, and social profiles.",
   },
   {
-    step: '02',
-    title: 'Customise Design',
+    step: "02",
+    title: "Customise Design",
     description:
-      'Adjust colours, dot patterns, corner styles, margins, and embed your own brand logo with live readability checks.',
+      "Adjust colours, dot patterns, corner styles, margins, and embed your own brand logo with live readability checks.",
   },
   {
-    step: '03',
-    title: 'Export & Manage',
+    step: "03",
+    title: "Export & Manage",
     description:
-      'Download crisp PNG, vector SVG, or print-ready PDF files, and save configurations to your local dashboard.',
+      "Download crisp PNG, vector SVG, or print-ready PDF files, and save configurations to your local dashboard.",
   },
 ];
 
 const FEATURES = [
   {
     icon: Palette,
-    title: 'Full Visual Customisation',
+    title: "Full Visual Customisation",
     description:
-      'Fine-tune foreground and background colours, dot patterns, corner shapes, and logo overlays in real time.',
+      "Fine-tune foreground and background colours, dot patterns, corner shapes, and logo overlays in real time.",
   },
   {
     icon: Download,
-    title: 'High-Res PNG, SVG & PDF',
+    title: "High-Res PNG, SVG & PDF",
     description:
-      'Export up to 2048px raster PNGs, scalable vector SVGs, or print-ready A4 PDFs without watermarks.',
+      "Export up to 2048px raster PNGs, scalable vector SVGs, or print-ready A4 PDFs without watermarks.",
   },
   {
     icon: FolderKanban,
-    title: 'Local Dashboard & History',
+    title: "Local Dashboard & History",
     description:
-      'Save, search, filter, rename, and re-export your QR codes anytime using browser localStorage.',
+      "Save, search, filter, rename, and re-export your QR codes anytime using browser localStorage.",
   },
   {
     icon: ShieldCheck,
-    title: 'Private & 100% Client-Side',
+    title: "Private & 100% Client-Side",
     description:
-      'No account required and no server uploads. Your Wi-Fi passwords, contacts, and links stay on your device.',
+      "No account required and no server uploads. Your Wi-Fi passwords, contacts, and links stay on your device.",
   },
 ];
 
@@ -65,13 +65,8 @@ export function Home() {
     <div className="space-y-20 pb-20">
       {/* Hero Section */}
       <section className="border-b border-slate-200/80 bg-white">
-        <div className="mx-auto max-w-7xl px-4 py-16 sm:px-6 sm:py-24 lg:px-8">
+        <div className="mx-auto max-w-7xl px-4 py-8 sm:px-6 sm:py-24 lg:px-8">
           <div className="mx-auto max-w-3xl text-center">
-            <div className="mb-5 inline-flex items-center gap-2 rounded-full border border-indigo-200 bg-indigo-50 px-3.5 py-1 text-xs font-medium text-indigo-700">
-              <Sparkles className="h-3.5 w-3.5" />
-              Instant, scannable QR codes in your browser
-            </div>
-
             <h1 className="text-4xl font-bold tracking-tight text-slate-900 sm:text-5xl">
               Create custom QR codes built for real-world scanning
             </h1>
