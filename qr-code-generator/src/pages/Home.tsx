@@ -5,7 +5,6 @@ import {
   Palette,
   QrCode,
   ShieldCheck,
-  Sparkles,
 } from "lucide-react";
 import { Link } from "react-router-dom";
 import { QRTypeIcon } from "../components/common/QRTypeIcon";
